@@ -1,6 +1,6 @@
-﻿Questions();
+﻿Question1();
 
-static void Questions();
+static void Question1()
 {
     System.Console.WriteLine("Welcome to CSCI ");
     System.Console.WriteLine("My motto is \"practice makes progress\"");
